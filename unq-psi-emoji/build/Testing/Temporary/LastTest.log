@@ -1,0 +1,35 @@
+Start testing: Nov 04 15:51 JST
+----------------------------------------------------------
+1/2 Testing: unit
+1/2 Test: unit
+Command: "/Users/jiale/code/shang/shuai/unq-psi-emoji/build/tests/unit_tests"
+Directory: /Users/jiale/code/shang/shuai/unq-psi-emoji/build
+"unit" start time: Nov 04 15:51 JST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"unit" end time: Nov 04 15:51 JST
+"unit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: integration
+2/2 Test: integration
+Command: "/usr/bin/env" "bash" "/Users/jiale/code/shang/shuai/unq-psi-emoji/tests/scripts/run_integration.sh"
+Directory: /Users/jiale/code/shang/shuai/unq-psi-emoji/build
+"integration" start time: Nov 04 15:51 JST
+Output:
+----------------------------------------------------------
+😎 出现在 ≥2 台服务器
+[OK] 集成测试通过，日志位于 /Users/jiale/code/shang/shuai/unq-psi-emoji/build/logs
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"integration" end time: Nov 04 15:51 JST
+"integration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 15:51 JST

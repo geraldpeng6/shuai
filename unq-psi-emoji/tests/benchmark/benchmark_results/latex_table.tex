@@ -1,0 +1,18 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Quorum PSI方案性能对比结果}
+\label{tab:performance}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\multirow{2}{*}{测试场景} & \multirow{2}{*}{参数设置} & \multicolumn{3}{c|}{计算时间 (ms)} \\
+\cline{3-5}
+ & & Ours & CCS21 & CCS24 \\
+\hline
+变化$t$ & $n=2^{20}, k=0.9t$ & 94.6 & 110.3 & 158.9 \\
+变化$n$ & $t=20, k=18$ & 15.4 & 15.5 & 21.5 \\
+变化$k$ & $t=20, n=2^{20}$ & 74.6 & 79.6 & 127.0 \\
+
+\hline
+\end{tabular}
+\end{table}
